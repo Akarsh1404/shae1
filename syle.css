@@ -1,0 +1,77 @@
+/* Solid Blue Background */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0066ff;
+    font-family: "Segoe UI", Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Stylish White Card */
+.box {
+    background: #ffffff;
+    width: 420px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 30px rgba(0,0,0,0.4);
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #003380;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+/* Labels */
+label {
+    font-weight: bold;
+    color: #003366;
+    font-size: 16px;
+}
+
+/* Input boxes */
+textarea {
+    width: 100%;
+    padding: 12px;
+    height: 90px;
+    border: 2px solid #0052cc;
+    border-radius: 12px;
+    resize: none;
+    font-size: 14px;
+    margin-top: 5px;
+    margin-bottom: 20px;
+    outline: none;
+    background: #f0f6ff;
+}
+
+/* Encrypt Button */
+button {
+    width: 100%;
+    padding: 12px;
+    font-size: 17px;
+    background-color: #003399;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-bottom: 20px;
+}
+
+button:hover {
+    background-color: #001f66;
+    transform: scale(1.02);
+}
+
+/* Fade Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
